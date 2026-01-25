@@ -43,29 +43,36 @@
 ## ⚡ Stats
 
 <div align="center">
-  <img width="390" src="https://github-readme-stats.vercel.app/api?username=ruaidris&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=9370DB&icon_color=9370DB&text_color=c9d1d9" alt="GitHub Stats" />
-  <img width="390" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruaidris&layout=compact&theme=radical&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=9370DB&text_color=c9d1d9&langs_count=8" alt="Top Languages" />
+  <img width="395" src="https://github-readme-stats.vercel.app/api?username=ruaidris&show_icons=true&theme=gruvbox&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img width="395" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruaidris&layout=compact&theme=gruvbox&hide_border=true&langs_count=8" alt="Top Languages" />
 </div>
 
+<!-- Streak Stats تغيير — script مجاني قد لا يعمل دائماً بسبب مشاكل API تُوصى بإزالته أو تعديل اللون-->
+<!--
 <div align="center">
-  <img width="60%" src="https://streak-stats.demolab.com/?user=ruaidris&theme=radical&hide_border=true&background=0d1117&ring=9370DB&fire=9370DB&currStreakLabel=9370DB" alt="GitHub Streak" />
+  <img width="60%" src="https://streak-stats.demolab.com/?user=ruaidris&theme=gruvbox&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </div>
+-->
 
 ---
 
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ruaidris&custom_title=Contribution%20Activity&hide_border=true&border_radius=15&bg_color=0d1117&color=9370DB&line=9370DB&point=FFFFFF&area_color=9370DB&title_color=FFFFFF&area=true" alt="Contribution Graph" width="95%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ruaidris&custom_title=Contribution%20Activity&hide_border=true&border_radius=15&bg_color=181818&color=c586d8&line=6741d9&point=FFFFFF&area_color=9370DB&title_color=FFFFFF&area=true" alt="Contribution Graph" width="90%"/>
 </div>
 
 ---
 
+
+<!-- إزالة الافعى مؤقتاً لاحتمالية المشاكل -->
+<!--
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
 </div>
+-->
 
 ---
 
@@ -124,3 +131,11 @@
 ### ✨ *"Design is not just what it looks like and feels like. Design is how it works."*
 
 </div>
+
+<!-- 
+ملاحظات 
+----------
+- تم تغيير الألوان لاعتماد ألوان gruvbox المحايدة للعَين
+- تم إخفاء Streak Stats و الافعى snake لوجود مشاكل تشغيل متكررة ويمكن إعادة إظهارها اذا تم التأكد من عمل الروابط
+- مساهمة graph activity غير مزعجة وتم تحسين الدرجات اللونية لتكون أكثر هدوءاً ووضوحاً
+-->
