@@ -49,7 +49,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ruaidris&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ruaidris&theme=radical&hide_border=true" alt="GitHub Streak" height="165"/>
 </div>
 
 ---
@@ -59,13 +59,9 @@
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ruaidris&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Graph" width="95%"/>
 </div>
-
-
 ---
-
-<div align="center">
-
-### 👀 Visitor Count
-  <img src="https://profile-counter.glitch.me/ruaidris/count.svg" alt="Visitor's Count" />
-</div>
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruaidris/ruaidris/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ruaidris/ruaidris/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ruaidris/ruaidris/output/github-contribution-grid-snake.svg">
+</picture>
