@@ -1,3 +1,17 @@
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=9370DB&center=true&vCenter=true&width=435&lines=Hi+there!+I'm+Rua+Natsheh+%F0%9F%91%8B;Computer+Science+Student;UI%2FUX+Designer;Laravel+Developer" alt="Typing SVG" />
+</div>
+
+<div align="center">
+  
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rua-natsheh)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ruaidris000@gmail.com)
+  ![Profile Views](https://komarev.com/ghpvc/?username=ruaidris&color=blueviolet&style=flat-square)
+  
+</div>
+
+---
+
 ## 👋 About Me
 ```javascript
 const rua = {
