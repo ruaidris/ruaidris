@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=9370DB&center=true&vCenter=true&width=435&lines=Hi+there!+I'm+Rua+Natsheh+%F0%9F%91%8B;Computer+Science+Student;UI%2FUX+Designer;Laravel+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=9370DB&center=true&vCenter=true&width=435&lines=Hi+there!+I'm+Rua+Natsheh+%F0%9F%91%8B;Computer+Science+Student;UI%2FUX+Designer;Full+Stack+Developer" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -18,88 +18,112 @@ const rua = {
     location: "Nablus, Palestine 🇵🇸",
     education: "Computer Science Student | Graduating Soon",
     roles: ["UI/UX Designer", "Full Stack Developer"],
-    currentFocus: "Completing UI/UX Design Training",
-    interests: ["User Experience", "Web Development", "Laravel"],
-    funFact: "I believe great design is invisible ✨"
+    currentFocus: "Building impactful digital experiences",
+    passion: ["User Experience", "Web Development", "Problem Solving"],
+    motto: "Great design is invisible ✨"
 };
 ```
-- 🎓 Computer Science student with focus on **Software Engineering & UX Design**
-- 🎨 UI/UX Design trainee - creating user-centered, accessible designs
-- 💻 Building web applications with **Laravel** and modern web technologies
-- 🌱 Currently enhancing my skills in **UX Research, Prototyping & Laravel Development**
-- 🚀 Passionate about solving real-world problems through technology and design
-- 💼 Open to **Software Engineering & UI/UX Design** opportunities
+
+🎓 Computer Science student specializing in **Software Engineering & UX Design**  
+🎨 Crafting user-centered digital experiences through design and code  
+💻 Building scalable web applications with **Laravel** and modern technologies  
+🚀 Passionate about transforming ideas into elegant solutions  
 
 ---
+
 ## 🛠️ Tech Stack
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
- ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+<div align="center">
 
+### 💻 Backend Development
+<img src="https://skillicons.dev/icons?i=php,laravel,python,nodejs&perline=4" alt="Backend" />
 
+### 🎨 Frontend Development
+<img src="https://skillicons.dev/icons?i=js,html,css,tailwind,bootstrap&perline=5" alt="Frontend" />
 
-### 🚀 Frameworks & Libraries 
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+### 🎨 Design & Database
+<img src="https://skillicons.dev/icons?i=figma,xd,mysql&perline=3" alt="Design & Database" />
 
-### 🎨 Design & UX Tools
+### 🔧 Tools & Environment
+<img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="Tools" />
 
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-
-
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-
-
+</div>
 
 ---
-## 📊 GitHub Stats
+
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ruaidris&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruaidris&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8" alt="Top Languages" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ruaidris&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Stats" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruaidris&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8" alt="Top Languages" width="48%"/>
 </div>
 
 <div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=ruaidris&theme=radical&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://nirzak-streak-stats.vercel.app/?user=ruaidris&theme=radical&hide_border=true" alt="GitHub Streak" width="60%"/>
 </div>
----
-
-## 🌱 Currently Learning & Exploring
-
-- 🔬 Advanced UX Research methodologies
-- 🎨 Design Systems and Component Libraries
-- 🔌 RESTful API Development with Laravel
-- ⚡ Modern JavaScript and Node.js
-- 🎨 TailwindCSS for rapid UI development
-- ♿ Accessibility (a11y) best practices
-- 📊 Data-driven design decisions
 
 ---
 
-## 💬 Let's Connect!
+## 📈 Contribution Graph
 
-I'm always interested in:
-- 🤝 Collaborating on open-source projects
-- 💼 Discussing career opportunities in Software Engineering or UI/UX Design
-- 🎨 Sharing insights about design and development best practices
-- 🌱 Learning from experienced professionals in the field
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ruaidris&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Graph" width="95%"/>
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ruaidris&theme=radical&no-frame=true&no-bg=false&margin-w=4&row=1" alt="Trophies"/>
+</div>
+
+---
+
+## 💼 Professional Focus
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://img.icons8.com/fluency/96/code.png" width="60"/>
+      <br/>
+      <strong>Full Stack Development</strong>
+      <br/>
+      Building robust web applications
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.icons8.com/fluency/96/design.png" width="60"/>
+      <br/>
+      <strong>UI/UX Design</strong>
+      <br/>
+      Creating intuitive user experiences
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+
+## 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rua-natsheh)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ruaidris000@gmail.com)
+
+<br/>
+
+### 💡 Open to opportunities in Software Engineering & UI/UX Design
+
+</div>
+
+---
 
 <div align="center">
   
-📧 **Email:** [ruaidris000@gmail.com](mailto:ruaidris000@gmail.com)  
-💼 **LinkedIn:** [linkedin.com/in/rua-natsheh](https://linkedin.com/in/rua-natsheh)  
-🌐 **Portfolio:** Coming Soon  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=16&fontAlignY=65&animation=twinkling" width="100%"/>
 
-</div>
+### ✨ *"Design is not just what it looks like and feels like. Design is how it works."*
 
----
-
-<div align="center">
-
-**Thanks for visiting my profile! Feel free to explore my repositories and reach out! 😊**
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 </div>
