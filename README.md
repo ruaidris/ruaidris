@@ -41,13 +41,9 @@
 ---
 
 ## ⚡ Stats
-
-<div align="center">
-  <img width="390" src="https://github-readme-stats.vercel.app/api?username=ruaidris&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&bg_color=FFFFFF&title_color=8B4513&icon_color=8B4513&text_color=333333" alt="GitHub Stats" />
-  <img width="390" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruaidris&layout=compact&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&bg_color=FFFFFF&title_color=8B4513&text_color=333333&langs_count=8" alt="Top Languages" />
-</div>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=ruaidris)](https://git.io/streak-stats)
+![](https://github-readme-stats.vercel.app/api?username=ruaidris&theme=dark&hide_border=true&include_all_commits=false&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=ruaidris&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=ruaidris&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
 
 ---
 
