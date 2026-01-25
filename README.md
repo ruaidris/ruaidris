@@ -41,7 +41,7 @@
 ---
 
 ## ⚡ Stats
-![](https://github-readme-stats.vercel.app/api?username=ruaidris&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![](https://github-readme-stats.vercel.app/api?username=ruaidris&theme=dark&hide_border=true&include_all_commits=false&count_private=true)
 ![](https://nirzak-streak-stats.vercel.app/?user=ruaidris&theme=dark&hide_border=false)
 
 ---
