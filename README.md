@@ -49,5 +49,5 @@
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ruaidris&custom_title=Contribution%20Activity&hide_border=true&border_radius=15&bg_color=FFFFFF&color=8B4513&line=8B4513&point=333333&area_color=F5F5DC&title_color=8B4513&area=true" alt="Contribution Graph" width="95%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ruaidris&custom_title=Contribution%20Activity&hide_border=true&border_radius=15&bg_color=0d1117&color=8B4513&line=8B4513&point=FFFFFF&area_color=1a1a1a&title_color=8B4513&area=true&theme=github-dark" alt="Contribution Graph" width="95%"/>
 </div>
