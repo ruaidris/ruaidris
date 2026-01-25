@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=8B4513&center=true&vCenter=true&width=435&lines=Hi+there!+I'm+Rua+Natsheh+%F0%9F%91%8B;Computer+Science+Student;UI%2FUX+Designer;Full+Stack+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=8B4513&center=true&vCenter=true&width=435&lines=Hi+there!+I'm+Rua+Natsheh+%F0%9F%91%8B;Computer+Science+Student;UI%2FUX+Designer" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -47,10 +47,9 @@
   <img width="390" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruaidris&layout=compact&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&bg_color=FFFFFF&title_color=8B4513&text_color=333333&langs_count=8" alt="Top Languages" />
 </div>
 
-<!-- Streak Stats removed due to potential API issues; consider alternatives if needed -->
-<!-- <div align="center">
-  <img width="60%" src="https://streak-stats.demolab.com/?user=ruaidris&theme=transparent&hide_border=true&background=FFFFFF&ring=8B4513&fire=8B4513&currStreakLabel=8B4513" alt="GitHub Streak" />
-</div> -->
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=ruaidris&theme=default&hide_border=true&background=FFFFFF&ring=8B4513&fire=8B4513&currStreakLabel=8B4513&stroke=8B4513&sideNums=333333&sideLabels=333333&dates=666666" alt="GitHub Streak" />
+</div>
 
 ---
 
@@ -62,13 +61,15 @@
 
 ---
 
-<!-- Contribution Snake removed due to potential loading issues; can be re-added if fixed -->
-<!-- ## 🐍 Contribution Snake
+## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruaidris/ruaidris/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ruaidris/ruaidris/output/github-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ruaidris/ruaidris/output/github-snake.svg">
+  </picture>
 </div>
--->
 
 ---
 
