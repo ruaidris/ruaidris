@@ -1,9 +1,57 @@
+## 👋 About Me
+```javascript
+const rua = {
+    location: "Nablus, Palestine 🇵🇸",
+    education: "Computer Science Student | Graduating Soon",
+    roles: ["UI/UX Designer", "Full Stack Developer"],
+    currentFocus: "Completing UI/UX Design Training",
+    interests: ["User Experience", "Web Development", "Laravel"],
+    funFact: "I believe great design is invisible ✨"
+};
+```
+- 🎓 Computer Science student with focus on **Software Engineering & UX Design**
+- 🎨 UI/UX Design trainee - creating user-centered, accessible designs
+- 💻 Building web applications with **Laravel** and modern web technologies
+- 🌱 Currently enhancing my skills in **UX Research, Prototyping & Laravel Development**
+- 🚀 Passionate about solving real-world problems through technology and design
+- 💼 Open to **Software Engineering & UI/UX Design** opportunities
+
 ---
+## 🛠️ Tech Stack
 
-## 🎨 Design Work
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+ ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
-🚧 **UI/UX Portfolio Coming Soon!**
 
+
+### 🚀 Frameworks & Libraries 
+![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### 🎨 Design & UX Tools
+
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+
+
+
+![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+
+
+
+---
+## 📊 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ruaidris&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruaidris&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8" alt="Top Languages" height="170"/>
+</div>
+
+<div align="center">
+  <img src="https://nirzak-streak-stats.vercel.app/?user=ruaidris&theme=radical&hide_border=true" alt="GitHub Streak"/>
+</div>
 ---
 
 ## 🌱 Currently Learning & Exploring
