@@ -6,7 +6,6 @@
   
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rua-natsheh)
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ruaidris000@gmail.com)
-  ![Profile Views](https://komarev.com/ghpvc/?username=ruaidris&color=blueviolet&style=flat-square)
   
 </div>
 
@@ -51,15 +50,12 @@ const rua = {
 
 ---
 
-## 📊 GitHub Analytics
+## ⚡ Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ruaidris&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Stats" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruaidris&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8" alt="Top Languages" width="48%"/>
-</div>
-
-<div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=ruaidris&theme=radical&hide_border=true" alt="GitHub Streak" width="60%"/>
+  <img width="390" src="https://github-readme-stats.vercel.app/api?username=ruaidris&theme=radical&count_private=true&show_icons=true&rank_icon=github&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img width="390" src="https://streak-stats.demolab.com/?user=ruaidris&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img width="325" src="https://github-readme-stats.vercel.app/api/top-langs?username=ruaidris&theme=radical&layout=donut&hide=css&langs_count=8&hide_border=true&show_icons=true&count_private=true" alt="Top Languages" />
 </div>
 
 ---
@@ -75,7 +71,7 @@ const rua = {
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ruaidris&theme=radical&no-frame=true&no-bg=false&margin-w=4&row=1" alt="Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=ruaidris&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="Trophies"/>
 </div>
 
 ---
@@ -113,6 +109,16 @@ const rua = {
 <br/>
 
 ### 💡 Open to opportunities in Software Engineering & UI/UX Design
+
+</div>
+
+---
+
+<div align="center">
+
+### 👀 Visitor Count
+
+<img src="https://profile-counter.glitch.me/ruaidris/count.svg" alt="Visitor Count" />
 
 </div>
 
