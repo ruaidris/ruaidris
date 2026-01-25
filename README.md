@@ -14,17 +14,6 @@
 ---
 
 ## 👋 About Me
-```javascript
-const rua = {
-    location: "Nablus, Palestine 🇵🇸",
-    education: "Computer Science Student | Graduating Soon",
-    roles: ["UI/UX Designer", "Full Stack Developer"],
-    currentFocus: "Building impactful digital experiences",
-    passion: ["User Experience", "Web Development", "Problem Solving"],
-    motto: "Great design is invisible ✨"
-};
-```
-
 🎓 Computer Science student specializing in **Software Engineering & UX Design**  
 🎨 Crafting user-centered digital experiences through design and code  
 💻 Building scalable web applications with **Laravel** and modern technologies  
@@ -55,9 +44,12 @@ const rua = {
 ## ⚡ Stats
 
 <div align="center">
-![](https://github-readme-stats.vercel.app/api?username=ruaidris&theme=default&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ruaidris&theme=default&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ruaidris&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+  <img src="https://github-readme-stats.vercel.app/api?username=ruaidris&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruaidris&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ruaidris&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
