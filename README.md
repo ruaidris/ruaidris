@@ -1,52 +1,30 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=8B4513&center=true&vCenter=true&width=435&lines=Hi+there!+I'm+Rua+Natsheh+%F0%9F%91%8B;Computer+Science+Student;UI%2FUX+Designer" alt="Typing SVG" />
-</div>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/card-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
+  <img src="assets/card-light.svg" width="100%" alt="Ru’a Natsheh. Digital Operations and Systems Lead. Co-founder and CEO of Sarab. Computer Science, Palestine Polytechnic University, 2026.">
+</picture>
 
-<div align="center">
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rua-natsheh)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ruaidris000@gmail.com)
-  
-</div>
+Hi, I’m Ru’a. I turn complicated daily work into clear systems, from the first idea to the people who use them.
 
----
+[Portfolio](https://rua-visions.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rua-natsheh) · [Email](mailto:ruaidris000@gmail.com)
 
-## 👋 About Me
+### Projects
 
-🎓 Computer Science student specializing in **Software Engineering & UX Design**  
-🎨 Crafting user-centered digital experiences through design and code  
-💻 Building scalable web applications with **Laravel** and modern technologies  
-🚀 Passionate about transforming ideas into elegant solutions  
+| Project | What it does |
+| :-- | :-- |
+| [**Sarab**](https://rua-visions.vercel.app/#p/sarab) | A water tank sensor, and an app that tells each home how many days its water will last |
+| [**Pretty Woman**](https://rua-visions.vercel.app/#p/pw) | Stock, till and online store in one system, with 1,150+ active products |
+| [**King Parking**](https://rua-visions.vercel.app/#p/king) | An internal system for a car park and car wash, from the first ticket to the end-of-shift count |
+| [**Cyber Lab**](https://rua-visions.vercel.app/#p/lab) | A safe place to learn web attacks, with AI that reviews your code |
 
----
+Most of the code is private, so each link opens the project’s story.
 
-## 🛠️ Tech Stack
+### Awards
 
-<div align="center">
-
-### 💻 Backend Development
-<img src="https://skillicons.dev/icons?i=php,laravel,python,nodejs&perline=4" alt="Backend" />
-
-### 🎨 Frontend Development
-<img src="https://skillicons.dev/icons?i=js,html,css,tailwind,bootstrap&perline=5" alt="Frontend" />
-
-### 🎨 Design & Database
-<img src="https://skillicons.dev/icons?i=figma,xd,mysql&perline=3" alt="Design & Database" />
-
-### 🔧 Tools & Environment
-<img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="Tools" />
-
-</div>
-
----
-
-## ⚡ Stats
-![](https://github-readme-stats.vercel.app/api?username=ruaidris&theme=dark&hide_border=true&include_all_commits=false&count_private=true) 
-![](https://nirzak-streak-stats.vercel.app/?user=ruaidris&theme=dark&hide_border=false)
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ruaidris&custom_title=Contribution%20Activity&hide_border=true&border_radius=15&bg_color=0d1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area_color=1a1a1a&title_color=FFFFFF&area=true&theme=github-dark" alt="Contribution Graph" width="95%"/>
-</div>
+```console
+$ cat awards.log
+2026-12  Youth Pitches 8 finalist, 10,000 AED for Sarab
+2026-11  Best Proposal, top three, UNCTAD course on AI in trade
+2024     Distinguished Entrepreneurship Ambassador, PPU Business Incubator
+```
